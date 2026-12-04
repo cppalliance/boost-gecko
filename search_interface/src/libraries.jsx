@@ -248,6 +248,10 @@ export const libraries = [
     name: 'IO',
   },
   {
+    key: 'int128',
+    name: 'Int128',
+  },
+  {
     key: 'integer',
     name: 'Integer',
   },

@@ -1,28 +1,28 @@
 boost:
-  version: '1_92_0'
-  root: '../boost_1_92_0'
-  link: 'https://archives.boost.io/release/1.92.0/source/boost_1_92_0_rc1.tar.gz'
+  version: '1_93_0'
+  root: '../boost_1_93_0'
+  link: 'https://archives.boost.io/release/1.93.0/source/boost_1_93_0_rc1.tar.gz'
 
 website-v2-docs:
   root: '../website-v2-docs/build'
   sections:
     - key: 'contributor-guide'
       name: 'Contributor Guide'
-      last-records: 501
-      last-words: 57440
-      last-lvls: 1711
+      last-records: 504
+      last-words: 58256
+      last-lvls: 1722
 
     - key: 'formal-reviews'
       name: 'Formal Reviews'
       last-records: 89
-      last-words: 9781
-      last-lvls: 316
+      last-words: 9782
+      last-lvls: 313
 
     - key: 'user-guide'
       name: 'User Guide'
-      last-records: 482
-      last-words: 106132
-      last-lvls: 1539
+      last-records: 500
+      last-words: 121692
+      last-lvls: 1594
 
 algolia:
   app-id: D7O1MLLTAF
@@ -111,9 +111,9 @@ crawlers:
   - name: BoostJson
     libraries:
       - key: json
-        last-records: 527
-        last-words: 59775
-        last-lvls: 1395
+        last-records: 542
+        last-words: 62916
+        last-lvls: 1425
 
   - name: BoostPreprocessor
     libraries:
@@ -121,13 +121,6 @@ crawlers:
         last-records: 516
         last-words: 79625
         last-lvls: 516
-
-  - name: BoostGIL
-    libraries:
-      - key: gil
-        last-records: 122
-        last-words: 25540
-        last-lvls: 298
 
   - name: BoostMPL
     libraries:
@@ -139,9 +132,9 @@ crawlers:
   - name: BoostOutcome
     libraries:
       - key: outcome
-        last-records: 450
-        last-words: 84127
-        last-lvls: 1468
+        last-records: 451
+        last-words: 84964
+        last-lvls: 1470
 
   - name: BoostTokenizer
     libraries:
@@ -167,9 +160,9 @@ crawlers:
   - name: BoostSerialization
     libraries:
       - key: serialization
-        last-records: 176
-        last-words: 38031
-        last-lvls: 360
+        last-records: 177
+        last-words: 38778
+        last-lvls: 361
 
   - name: BoostFormat
     libraries:
@@ -187,7 +180,7 @@ crawlers:
 
       - key: wave
         last-records: 19
-        last-words: 20146
+        last-words: 20160
         last-lvls: 19
 
   - name: Helmethead
@@ -211,13 +204,8 @@ crawlers:
     libraries:
       - key: numeric/interval
         last-records: 9
-        last-words: 14223
+        last-words: 14601
         last-lvls: 9
-
-      - key: numeric/ublas
-        last-records: 71
-        last-words: 44515
-        last-lvls: 71
 
   - name: Tarentola
     libraries:
@@ -242,11 +230,6 @@ crawlers:
         last-records: 25
         last-words: 5294
         last-lvls: 37
-
-      - key: filesystem
-        last-records: 111
-        last-words: 28650
-        last-lvls: 242
 
       - key: flyweight
         last-records: 163
@@ -279,9 +262,9 @@ crawlers:
         last-lvls: 50
 
       - key: uuid
-        last-records: 101
-        last-words: 7510
-        last-lvls: 257
+        last-records: 102
+        last-words: 7574
+        last-lvls: 259
 
   - name: Doxygen
     libraries:
@@ -303,34 +286,44 @@ crawlers:
   - name: Antora
     libraries:
       - key: decimal
-        last-records: 271
-        last-words: 33477
-        last-lvls: 727
+        last-records: 286
+        last-words: 35933
+        last-lvls: 758
 
       - key: dynamic_bitset
-        last-records: 1238
-        last-words: 21801
-        last-lvls: 2181
+        last-records: 1466
+        last-words: 32995
+        last-lvls: 2617
+
+      - key: gil
+        last-records: 13217
+        last-words: 183643
+        last-lvls: 20833
 
       - key: graph
-        last-records: 1409
-        last-words: 147669
-        last-lvls: 6448
+        last-records: 1449
+        last-words: 154975
+        last-lvls: 6663
+
+      - key: int128
+        last-records: 289
+        last-words: 42496
+        last-lvls: 668
 
       - key: msm
-        last-records: 786
-        last-words: 46752
-        last-lvls: 2555
+        last-records: 788
+        last-words: 46877
+        last-lvls: 2560
 
       - key: openmethod
-        last-records: 1350
-        last-words: 24576
-        last-lvls: 2396
+        last-records: 2453
+        last-words: 75102
+        last-lvls: 4521
 
       - key: redis
-        last-records: 1011
-        last-words: 28982
-        last-lvls: 1748
+        last-records: 1024
+        last-words: 31261
+        last-lvls: 1773
 
       - key: unordered
         last-records: 1456
@@ -338,9 +331,9 @@ crawlers:
         last-lvls: 8088
 
       - key: url
-        last-records: 6847
-        last-words: 116654
-        last-lvls: 12694
+        last-records: 6849
+        last-words: 117848
+        last-lvls: 12696
 
   - name: AsciiDoc
     libraries:
@@ -360,9 +353,9 @@ crawlers:
         last-lvls: 329
 
       - key: charconv
-        last-records: 87
-        last-words: 4351
-        last-lvls: 218
+        last-records: 88
+        last-words: 4434
+        last-lvls: 220
 
       - key: cobalt
         last-records: 163
@@ -375,14 +368,14 @@ crawlers:
         last-lvls: 309
 
       - key: container_hash
-        last-records: 46
-        last-words: 7052
-        last-lvls: 93
+        last-records: 47
+        last-words: 7109
+        last-lvls: 95
 
       - key: describe
-        last-records: 76
-        last-words: 6908
-        last-lvls: 171
+        last-records: 77
+        last-words: 6919
+        last-lvls: 173
 
       - key: endian
         last-records: 91
@@ -410,9 +403,9 @@ crawlers:
         last-lvls: 55
 
       - key: leaf
-        last-records: 139
-        last-words: 22372
-        last-lvls: 304
+        last-records: 137
+        last-words: 22632
+        last-lvls: 299
 
       - key: mp11
         last-records: 239
@@ -420,14 +413,14 @@ crawlers:
         last-lvls: 674
 
       - key: predef
-        last-records: 177
-        last-words: 8575
-        last-lvls: 473
+        last-records: 181
+        last-words: 8648
+        last-lvls: 482
 
       - key: process
-        last-records: 44
-        last-words: 8932
-        last-lvls: 84
+        last-records: 46
+        last-words: 9114
+        last-lvls: 88
 
       - key: qvm
         last-records: 211
@@ -440,9 +433,9 @@ crawlers:
         last-lvls: 711
 
       - key: system
-        last-records: 124
-        last-words: 14927
-        last-lvls: 364
+        last-records: 125
+        last-words: 14935
+        last-lvls: 366
 
       - key: throw_exception
         last-records: 15
@@ -473,13 +466,13 @@ crawlers:
 
       - key: any
         last-records: 64
-        last-words: 3428
+        last-words: 3457
         last-lvls: 203
 
       - key: asio
-        last-records: 10708
-        last-words: 402360
-        last-lvls: 39155
+        last-records: 11692
+        last-words: 447236
+        last-lvls: 42938
 
       - key: atomic
         last-records: 82
@@ -487,14 +480,14 @@ crawlers:
         last-lvls: 152
 
       - key: beast
-        last-records: 4874
-        last-words: 161609
-        last-lvls: 18418
+        last-records: 4885
+        last-words: 162628
+        last-lvls: 18459
 
       - key: bimap
-        last-records: 170
-        last-words: 37715
-        last-lvls: 418
+        last-records: 171
+        last-words: 37784
+        last-lvls: 420
 
       - key: bind
         last-records: 64
@@ -522,18 +515,18 @@ crawlers:
         last-lvls: 2531
 
       - key: config
-        last-records: 63
-        last-words: 16975
-        last-lvls: 107
+        last-records: 64
+        last-words: 17149
+        last-lvls: 109
 
       - key: container
-        last-records: 771
-        last-words: 134360
-        last-lvls: 2621
+        last-records: 778
+        last-words: 142845
+        last-lvls: 2646
 
       - key: context
         last-records: 115
-        last-words: 7450
+        last-words: 7453
         last-lvls: 276
 
       - key: contract
@@ -587,9 +580,14 @@ crawlers:
         last-lvls: 149
 
       - key: fiber
-        last-records: 375
-        last-words: 36178
-        last-lvls: 977
+        last-records: 376
+        last-words: 36674
+        last-lvls: 980
+
+      - key: filesystem
+        last-records: 283
+        last-words: 50795
+        last-lvls: 717
 
       - key: foreach
         last-records: 18
@@ -627,9 +625,9 @@ crawlers:
         last-lvls: 7006
 
       - key: geometry
-        last-records: 2560
-        last-words: 87977
-        last-lvls: 10748
+        last-records: 2561
+        last-words: 88176
+        last-lvls: 10750
 
       - key: heap
         last-records: 93
@@ -637,13 +635,13 @@ crawlers:
         last-lvls: 296
 
       - key: histogram
-        last-records: 453
-        last-words: 40312
-        last-lvls: 1444
+        last-records: 459
+        last-words: 40417
+        last-lvls: 1468
 
       - key: hof
         last-records: 415
-        last-words: 13372
+        last-words: 13378
         last-lvls: 1162
 
       - key: icl
@@ -653,18 +651,18 @@ crawlers:
 
       - key: integer
         last-records: 68
-        last-words: 4410
+        last-words: 4418
         last-lvls: 123
 
       - key: interprocess
-        last-records: 758
-        last-words: 88213
-        last-lvls: 2303
+        last-records: 766
+        last-words: 89835
+        last-lvls: 2322
 
       - key: intrusive
-        last-records: 671
-        last-words: 148901
-        last-lvls: 2142
+        last-records: 600
+        last-words: 201498
+        last-lvls: 1853
 
       - key: lambda
         last-records: 63
@@ -687,14 +685,14 @@ crawlers:
         last-lvls: 162
 
       - key: log
-        last-records: 1782
-        last-words: 120287
-        last-lvls: 7647
+        last-records: 1790
+        last-words: 120800
+        last-lvls: 7676
 
       - key: math
-        last-records: 2049
-        last-words: 364942
-        last-lvls: 7235
+        last-records: 2124
+        last-words: 381802
+        last-lvls: 7478
 
       - key: metaparse
         last-records: 744
@@ -702,13 +700,13 @@ crawlers:
         last-lvls: 1477
 
       - key: move
-        last-records: 112
-        last-words: 9725
-        last-lvls: 284
+        last-records: 127
+        last-words: 13204
+        last-lvls: 313
 
       - key: mpi
         last-records: 182
-        last-words: 23947
+        last-words: 23954
         last-lvls: 581
 
       - key: multi_array
@@ -717,9 +715,9 @@ crawlers:
         last-lvls: 28
 
       - key: multiprecision
-        last-records: 204
+        last-records: 203
         last-words: 68001
-        last-lvls: 768
+        last-lvls: 604
 
       - key: mysql
         last-records: 3692
@@ -727,9 +725,9 @@ crawlers:
         last-lvls: 14379
 
       - key: mqtt5
-        last-records: 629
-        last-words: 28563
-        last-lvls: 2025
+        last-records: 633
+        last-words: 28997
+        last-lvls: 2038
 
       - key: numeric/conversion
         last-records: 57
@@ -747,8 +745,8 @@ crawlers:
         last-lvls: 199
 
       - key: parser
-        last-records: 598
-        last-words: 63487
+        last-records: 614
+        last-words: 63535
         last-lvls: 581
 
       - key: pfr
@@ -758,13 +756,13 @@ crawlers:
 
       - key: phoenix
         last-records: 208
-        last-words: 20468
+        last-words: 20470
         last-lvls: 586
 
       - key: poly_collection
-        last-records: 107
-        last-words: 16505
-        last-lvls: 204
+        last-records: 161
+        last-words: 20622
+        last-lvls: 312
 
       - key: pool
         last-records: 137
@@ -787,13 +785,13 @@ crawlers:
         last-lvls: 3516
 
       - key: python
-        last-records: 510
-        last-words: 45343
+        last-records: 542
+        last-words: 50010
         last-lvls: 1301
 
       - key: random
         last-records: 454
-        last-words: 34460
+        last-words: 34461
         last-lvls: 1892
 
       - key: range
@@ -817,9 +815,9 @@ crawlers:
         last-lvls: 455
 
       - key: scope
-        last-records: 99
-        last-words: 16967
-        last-lvls: 306
+        last-records: 100
+        last-words: 16977
+        last-lvls: 308
 
       - key: scope_exit
         last-records: 43
@@ -877,9 +875,9 @@ crawlers:
         last-lvls: 3764
 
       - key: thread
-        last-records: 740
-        last-words: 63219
-        last-lvls: 1464
+        last-records: 742
+        last-words: 63401
+        last-lvls: 1468
 
       - key: tribool
         last-records: 45
@@ -903,7 +901,7 @@ crawlers:
 
       - key: type_index
         last-records: 99
-        last-words: 7437
+        last-words: 7486
         last-lvls: 284
 
       - key: type_traits
